@@ -1,4 +1,3 @@
-```markdown
 # 📊 Multi Linear Regression Project
 
 This repository contains a Jupyter Notebook implementation of **Multiple Linear Regression** using Python.  
@@ -54,8 +53,6 @@ You can install the dependencies with:
 pip install numpy pandas scikit-learn jupyter
 ```
 
----
-
 ## ▶️ How to Run
 
 1. Clone this repository:
@@ -81,3 +78,4 @@ pip install numpy pandas scikit-learn jupyter
 - The code can be extended for polynomial regression or other ML algorithms.
 
 ---
+
